@@ -1,0 +1,9 @@
+{
+    "name": "revenue-system-root",
+    "private": true,
+    "scripts": {
+        "install": "cd Web && npm install",
+        "build": "cd Web && npm run build",
+        "start": "cd Web && npm start"
+    }
+}
